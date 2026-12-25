@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 780" role="img">
+<title>按视频分组的五折验证，圆点表示单折，菱形表示合并折外宏 F1</title>
+<rect width="1000" height="780" fill="#fafbfc"/>
+<g font-family="system-ui, sans-serif" fill="#142c3c">
+<text x="32" y="44" text-anchor="start" font-size="26" font-weight="700">四种方法在不同视频组合上的表现</text>
+<text x="32" y="78" text-anchor="start" font-size="16" font-weight="400">宏平均 F1（%）     圆点为每折成绩，菱形为合并折外成绩。五折使用不同的评估视频。</text>
+<text x="966" y="115" text-anchor="end" font-size="15" font-weight="600">合并</text>
+<text x="234.0" y="115" text-anchor="middle" font-size="14" font-weight="400">0</text>
+<path d="M234.0 126 V715" stroke="#d6e1e7"/>
+<text x="365.0" y="115" text-anchor="middle" font-size="14" font-weight="400">20</text>
+<path d="M365.0 126 V715" stroke="#d6e1e7"/>
+<text x="496.0" y="115" text-anchor="middle" font-size="14" font-weight="400">40</text>
+<path d="M496.0 126 V715" stroke="#d6e1e7"/>
+<text x="627.0" y="115" text-anchor="middle" font-size="14" font-weight="400">60</text>
+<path d="M627.0 126 V715" stroke="#d6e1e7"/>
+<text x="758.0" y="115" text-anchor="middle" font-size="14" font-weight="400">80</text>
+<path d="M758.0 126 V715" stroke="#d6e1e7"/>
+<text x="889.0" y="115" text-anchor="middle" font-size="14" font-weight="400">100</text>
+<path d="M889.0 126 V715" stroke="#d6e1e7"/>
+<text x="31" y="201" text-anchor="start" font-size="18" font-weight="600">全部</text>
+<path d="M30 130 H970" stroke="#d6e1e7"/>
+<text x="96" y="158" text-anchor="start" font-size="15" font-weight="400">HOG + SVM</text>
+<path d="M758.74015 153 H829.7749" stroke="#526679" opacity=".38" stroke-width="2"/>
+<circle cx="815.00465" cy="147" r="4" fill="#526679" opacity=".54"><title>折 1 · 88.70</title></circle>
+<circle cx="797.5292499999999" cy="150" r="4" fill="#526679" opacity=".54"><title>折 2 · 86.03</title></circle>
+<circle cx="829.7749" cy="153" r="4" fill="#526679" opacity=".54"><title>折 3 · 90.96</title></circle>
+<circle cx="758.74015" cy="156" r="4" fill="#526679" opacity=".54"><title>折 4 · 80.11</title></circle>
+<circle cx="792.8852999999999" cy="159" r="4" fill="#526679" opacity=".54"><title>折 5 · 85.33</title></circle>
+<path d="M800.17545 145 l8 8 -8 8 -8 -8 z" fill="#526679" stroke="white" stroke-width="1.5"/>
+<text x="966" y="158" text-anchor="end" font-size="16" font-weight="600">86.439</text>
+<text x="96" y="190" text-anchor="start" font-size="15" font-weight="400">RGB CNN</text>
+<path d="M678.876 185 H815.378" stroke="#116d68" opacity=".38" stroke-width="2"/>
+<circle cx="815.378" cy="179" r="4" fill="#116d68" opacity=".54"><title>折 1 · 88.76</title></circle>
+<circle cx="678.876" cy="182" r="4" fill="#116d68" opacity=".54"><title>折 2 · 67.92</title></circle>
+<circle cx="809.73845" cy="185" r="4" fill="#116d68" opacity=".54"><title>折 3 · 87.90</title></circle>
+<circle cx="738.21245" cy="188" r="4" fill="#116d68" opacity=".54"><title>折 4 · 76.98</title></circle>
+<circle cx="723.98585" cy="191" r="4" fill="#116d68" opacity=".54"><title>折 5 · 74.81</title></circle>
+<path d="M757.83625 177 l8 8 -8 8 -8 -8 z" fill="#116d68" stroke="white" stroke-width="1.5"/>
+<text x="966" y="190" text-anchor="end" font-size="16" font-weight="600">79.975</text>
+<text x="96" y="222" text-anchor="start" font-size="15" font-weight="400">IR CNN</text>
+<path d="M779.9687 217 H817.71635" stroke="#ae5610" opacity=".38" stroke-width="2"/>
+<circle cx="794.11015" cy="211" r="4" fill="#ae5610" opacity=".54"><title>折 1 · 85.51</title></circle>
+<circle cx="779.9687" cy="214" r="4" fill="#ae5610" opacity=".54"><title>折 2 · 83.35</title></circle>
+<circle cx="817.71635" cy="217" r="4" fill="#ae5610" opacity=".54"><title>折 3 · 89.12</title></circle>
+<circle cx="807.8847999999999" cy="220" r="4" fill="#ae5610" opacity=".54"><title>折 4 · 87.62</title></circle>
+<circle cx="798.22355" cy="223" r="4" fill="#ae5610" opacity=".54"><title>折 5 · 86.14</title></circle>
+<path d="M799.1078 209 l8 8 -8 8 -8 -8 z" fill="#ae5610" stroke="white" stroke-width="1.5"/>
+<text x="966" y="222" text-anchor="end" font-size="16" font-weight="600">86.276</text>
+<text x="96" y="254" text-anchor="start" font-size="15" font-weight="400">Gated CNN</text>
+<path d="M789.91815 249 H857.1800999999999" stroke="#6348a0" opacity=".38" stroke-width="2"/>
+<circle cx="857.1800999999999" cy="243" r="4" fill="#6348a0" opacity=".54"><title>折 1 · 95.14</title></circle>
+<circle cx="835.1852" cy="246" r="4" fill="#6348a0" opacity=".54"><title>折 2 · 91.78</title></circle>
+<circle cx="813.30165" cy="249" r="4" fill="#6348a0" opacity=".54"><title>折 3 · 88.44</title></circle>
+<circle cx="794.1756499999999" cy="252" r="4" fill="#6348a0" opacity=".54"><title>折 4 · 85.52</title></circle>
+<circle cx="789.91815" cy="255" r="4" fill="#6348a0" opacity=".54"><title>折 5 · 84.87</title></circle>
+<path d="M821.7315 241 l8 8 -8 8 -8 -8 z" fill="#6348a0" stroke="white" stroke-width="1.5"/>
+<text x="966" y="254" text-anchor="end" font-size="16" font-weight="600">89.730</text>
+<text x="31" y="350" text-anchor="start" font-size="18" font-weight="600">近景</text>
+<path d="M30 279 H970" stroke="#d6e1e7"/>
+<text x="96" y="307" text-anchor="start" font-size="15" font-weight="400">HOG + SVM</text>
+<path d="M707.09995 302 H834.69395" stroke="#526679" opacity=".38" stroke-width="2"/>
+<circle cx="815.18805" cy="296" r="4" fill="#526679" opacity=".54"><title>折 1 · 88.73</title></circle>
+<circle cx="798.31525" cy="299" r="4" fill="#526679" opacity=".54"><title>折 2 · 86.16</title></circle>
+<circle cx="834.69395" cy="302" r="4" fill="#526679" opacity=".54"><title>折 3 · 91.71</title></circle>
+<circle cx="707.09995" cy="305" r="4" fill="#526679" opacity=".54"><title>折 4 · 72.23</title></circle>
+<circle cx="816.5832" cy="308" r="4" fill="#526679" opacity=".54"><title>折 5 · 88.94</title></circle>
+<path d="M803.84345 294 l8 8 -8 8 -8 -8 z" fill="#526679" stroke="white" stroke-width="1.5"/>
+<text x="966" y="307" text-anchor="end" font-size="16" font-weight="600">86.999</text>
+<text x="96" y="339" text-anchor="start" font-size="15" font-weight="400">RGB CNN</text>
+<path d="M776.49065 334 H851.0231" stroke="#116d68" opacity=".38" stroke-width="2"/>
+<circle cx="807.9503" cy="328" r="4" fill="#116d68" opacity=".54"><title>折 1 · 87.63</title></circle>
+<circle cx="817.7884" cy="331" r="4" fill="#116d68" opacity=".54"><title>折 2 · 89.13</title></circle>
+<circle cx="794.8634" cy="334" r="4" fill="#116d68" opacity=".54"><title>折 3 · 85.63</title></circle>
+<circle cx="851.0231" cy="337" r="4" fill="#116d68" opacity=".54"><title>折 4 · 94.20</title></circle>
+<circle cx="776.49065" cy="340" r="4" fill="#116d68" opacity=".54"><title>折 5 · 82.82</title></circle>
+<path d="M810.28865 326 l8 8 -8 8 -8 -8 z" fill="#116d68" stroke="white" stroke-width="1.5"/>
+<text x="966" y="339" text-anchor="end" font-size="16" font-weight="600">87.983</text>
+<text x="96" y="371" text-anchor="start" font-size="15" font-weight="400">IR CNN</text>
+<path d="M688.1311499999999 366 H809.483" stroke="#ae5610" opacity=".38" stroke-width="2"/>
+<circle cx="766.0433999999999" cy="360" r="4" fill="#ae5610" opacity=".54"><title>折 1 · 81.23</title></circle>
+<circle cx="786.40735" cy="363" r="4" fill="#ae5610" opacity=".54"><title>折 2 · 84.34</title></circle>
+<circle cx="809.483" cy="366" r="4" fill="#ae5610" opacity=".54"><title>折 3 · 87.86</title></circle>
+<circle cx="688.1311499999999" cy="369" r="4" fill="#ae5610" opacity=".54"><title>折 4 · 69.33</title></circle>
+<circle cx="804.4132999999999" cy="372" r="4" fill="#ae5610" opacity=".54"><title>折 5 · 87.09</title></circle>
+<path d="M774.78765 358 l8 8 -8 8 -8 -8 z" fill="#ae5610" stroke="white" stroke-width="1.5"/>
+<text x="966" y="371" text-anchor="end" font-size="16" font-weight="600">82.563</text>
+<text x="96" y="403" text-anchor="start" font-size="15" font-weight="400">Gated CNN</text>
+<path d="M760.20735 398 H863.09475" stroke="#6348a0" opacity=".38" stroke-width="2"/>
+<circle cx="857.59275" cy="392" r="4" fill="#6348a0" opacity=".54"><title>折 1 · 95.20</title></circle>
+<circle cx="863.09475" cy="395" r="4" fill="#6348a0" opacity=".54"><title>折 2 · 96.05</title></circle>
+<circle cx="854.4553" cy="398" r="4" fill="#6348a0" opacity=".54"><title>折 3 · 94.73</title></circle>
+<circle cx="760.20735" cy="401" r="4" fill="#6348a0" opacity=".54"><title>折 4 · 80.34</title></circle>
+<circle cx="838.3684999999999" cy="404" r="4" fill="#6348a0" opacity=".54"><title>折 5 · 92.27</title></circle>
+<path d="M841.76795 390 l8 8 -8 8 -8 -8 z" fill="#6348a0" stroke="white" stroke-width="1.5"/>
+<text x="966" y="403" text-anchor="end" font-size="16" font-weight="600">92.789</text>
+<text x="31" y="499" text-anchor="start" font-size="18" font-weight="600">中景</text>
+<path d="M30 428 H970" stroke="#d6e1e7"/>
+<text x="96" y="456" text-anchor="start" font-size="15" font-weight="400">HOG + SVM</text>
+<path d="M761.80555 451 H832.70275" stroke="#526679" opacity=".38" stroke-width="2"/>
+<circle cx="821.4694999999999" cy="445" r="4" fill="#526679" opacity=".54"><title>折 1 · 89.69</title></circle>
+<circle cx="785.60825" cy="448" r="4" fill="#526679" opacity=".54"><title>折 2 · 84.22</title></circle>
+<circle cx="832.70275" cy="451" r="4" fill="#526679" opacity=".54"><title>折 3 · 91.41</title></circle>
+<circle cx="776.6937" cy="454" r="4" fill="#526679" opacity=".54"><title>折 4 · 82.85</title></circle>
+<circle cx="761.80555" cy="457" r="4" fill="#526679" opacity=".54"><title>折 5 · 80.58</title></circle>
+<path d="M799.86105 443 l8 8 -8 8 -8 -8 z" fill="#526679" stroke="white" stroke-width="1.5"/>
+<text x="966" y="456" text-anchor="end" font-size="16" font-weight="600">86.391</text>
+<text x="96" y="488" text-anchor="start" font-size="15" font-weight="400">RGB CNN</text>
+<path d="M676.78 483 H819.5568999999999" stroke="#116d68" opacity=".38" stroke-width="2"/>
+<circle cx="819.5568999999999" cy="477" r="4" fill="#116d68" opacity=".54"><title>折 1 · 89.40</title></circle>
+<circle cx="682.19685" cy="480" r="4" fill="#116d68" opacity=".54"><title>折 2 · 68.43</title></circle>
+<circle cx="802.0815" cy="483" r="4" fill="#116d68" opacity=".54"><title>折 3 · 86.73</title></circle>
+<circle cx="704.32275" cy="486" r="4" fill="#116d68" opacity=".54"><title>折 4 · 71.81</title></circle>
+<circle cx="676.78" cy="489" r="4" fill="#116d68" opacity=".54"><title>折 5 · 67.60</title></circle>
+<path d="M747.9916 475 l8 8 -8 8 -8 -8 z" fill="#116d68" stroke="white" stroke-width="1.5"/>
+<text x="966" y="488" text-anchor="end" font-size="16" font-weight="600">78.472</text>
+<text x="96" y="520" text-anchor="start" font-size="15" font-weight="400">IR CNN</text>
+<path d="M776.4055 515 H836.076" stroke="#ae5610" opacity=".38" stroke-width="2"/>
+<circle cx="800.04445" cy="509" r="4" fill="#ae5610" opacity=".54"><title>折 1 · 86.42</title></circle>
+<circle cx="792.0993" cy="512" r="4" fill="#ae5610" opacity=".54"><title>折 2 · 85.21</title></circle>
+<circle cx="825.10475" cy="515" r="4" fill="#ae5610" opacity=".54"><title>折 3 · 90.25</title></circle>
+<circle cx="836.076" cy="518" r="4" fill="#ae5610" opacity=".54"><title>折 4 · 91.92</title></circle>
+<circle cx="776.4055" cy="521" r="4" fill="#ae5610" opacity=".54"><title>折 5 · 82.81</title></circle>
+<path d="M807.34115 507 l8 8 -8 8 -8 -8 z" fill="#ae5610" stroke="white" stroke-width="1.5"/>
+<text x="966" y="520" text-anchor="end" font-size="16" font-weight="600">87.533</text>
+<text x="96" y="552" text-anchor="start" font-size="15" font-weight="400">Gated CNN</text>
+<path d="M745.94145 547 H853.89855" stroke="#6348a0" opacity=".38" stroke-width="2"/>
+<circle cx="853.89855" cy="541" r="4" fill="#6348a0" opacity=".54"><title>折 1 · 94.64</title></circle>
+<circle cx="812.2209" cy="544" r="4" fill="#6348a0" opacity=".54"><title>折 2 · 88.28</title></circle>
+<circle cx="793.3176" cy="547" r="4" fill="#6348a0" opacity=".54"><title>折 3 · 85.39</title></circle>
+<circle cx="800.8042499999999" cy="550" r="4" fill="#6348a0" opacity=".54"><title>折 4 · 86.53</title></circle>
+<circle cx="745.94145" cy="553" r="4" fill="#6348a0" opacity=".54"><title>折 5 · 78.16</title></circle>
+<path d="M804.6884 539 l8 8 -8 8 -8 -8 z" fill="#6348a0" stroke="white" stroke-width="1.5"/>
+<text x="966" y="552" text-anchor="end" font-size="16" font-weight="600">87.128</text>
+<text x="31" y="648" text-anchor="start" font-size="18" font-weight="600">远景</text>
+<path d="M30 577 H970" stroke="#d6e1e7"/>
+<text x="96" y="605" text-anchor="start" font-size="15" font-weight="400">HOG + SVM</text>
+<path d="M696.823 600 H793.7040499999999" stroke="#526679" opacity=".38" stroke-width="2"/>
+<circle cx="793.7040499999999" cy="594" r="4" fill="#526679" opacity=".54"><title>折 1 · 85.45</title></circle>
+<circle cx="792.3874999999999" cy="597" r="4" fill="#526679" opacity=".54"><title>折 2 · 85.25</title></circle>
+<circle cx="777.6107" cy="600" r="4" fill="#526679" opacity=".54"><title>折 3 · 82.99</title></circle>
+<circle cx="696.823" cy="603" r="4" fill="#526679" opacity=".54"><title>折 4 · 70.66</title></circle>
+<circle cx="734.30865" cy="606" r="4" fill="#526679" opacity=".54"><title>折 5 · 76.38</title></circle>
+<path d="M771.63055 592 l8 8 -8 8 -8 -8 z" fill="#526679" stroke="white" stroke-width="1.5"/>
+<text x="966" y="605" text-anchor="end" font-size="16" font-weight="600">82.081</text>
+<text x="96" y="637" text-anchor="start" font-size="15" font-weight="400">RGB CNN</text>
+<path d="M604.19945 632 H827.8033499999999" stroke="#116d68" opacity=".38" stroke-width="2"/>
+<circle cx="817.8932" cy="626" r="4" fill="#116d68" opacity=".54"><title>折 1 · 89.14</title></circle>
+<circle cx="604.19945" cy="629" r="4" fill="#116d68" opacity=".54"><title>折 2 · 56.52</title></circle>
+<circle cx="827.8033499999999" cy="632" r="4" fill="#116d68" opacity=".54"><title>折 3 · 90.66</title></circle>
+<circle cx="654.6737499999999" cy="635" r="4" fill="#116d68" opacity=".54"><title>折 4 · 64.22</title></circle>
+<circle cx="677.49395" cy="638" r="4" fill="#116d68" opacity=".54"><title>折 5 · 67.71</title></circle>
+<path d="M690.6594499999999 624 l8 8 -8 8 -8 -8 z" fill="#116d68" stroke="white" stroke-width="1.5"/>
+<text x="966" y="637" text-anchor="end" font-size="16" font-weight="600">69.719</text>
+<text x="96" y="669" text-anchor="start" font-size="15" font-weight="400">IR CNN</text>
+<path d="M741.21235 664 H828.9889" stroke="#ae5610" opacity=".38" stroke-width="2"/>
+<circle cx="828.9889" cy="658" r="4" fill="#ae5610" opacity=".54"><title>折 1 · 90.84</title></circle>
+<circle cx="741.21235" cy="661" r="4" fill="#ae5610" opacity=".54"><title>折 2 · 77.44</title></circle>
+<circle cx="766.8556" cy="664" r="4" fill="#ae5610" opacity=".54"><title>折 3 · 81.35</title></circle>
+<circle cx="819.8058" cy="667" r="4" fill="#ae5610" opacity=".54"><title>折 4 · 89.44</title></circle>
+<circle cx="771.9187499999999" cy="670" r="4" fill="#ae5610" opacity=".54"><title>折 5 · 82.12</title></circle>
+<path d="M781.2787 656 l8 8 -8 8 -8 -8 z" fill="#ae5610" stroke="white" stroke-width="1.5"/>
+<text x="966" y="669" text-anchor="end" font-size="16" font-weight="600">83.554</text>
+<text x="96" y="701" text-anchor="start" font-size="15" font-weight="400">Gated CNN</text>
+<path d="M758.45195 696 H864.62745" stroke="#6348a0" opacity=".38" stroke-width="2"/>
+<circle cx="864.62745" cy="690" r="4" fill="#6348a0" opacity=".54"><title>折 1 · 96.28</title></circle>
+<circle cx="841.4208" cy="693" r="4" fill="#6348a0" opacity=".54"><title>折 2 · 92.74</title></circle>
+<circle cx="814.8016" cy="696" r="4" fill="#6348a0" opacity=".54"><title>折 3 · 88.67</title></circle>
+<circle cx="758.45195" cy="699" r="4" fill="#6348a0" opacity=".54"><title>折 4 · 80.07</title></circle>
+<circle cx="759.69645" cy="702" r="4" fill="#6348a0" opacity=".54"><title>折 5 · 80.26</title></circle>
+<path d="M822.3471999999999 688 l8 8 -8 8 -8 -8 z" fill="#6348a0" stroke="white" stroke-width="1.5"/>
+<text x="966" y="701" text-anchor="end" font-size="16" font-weight="600">89.824</text>
+<text x="32" y="755" text-anchor="start" font-size="15" font-weight="400">AVID train · 102 段视频 · 每个目标仅在外层计分一次。景别依据原图框尺寸，未测物理距离。</text>
+</g></svg>
