@@ -1,63 +1,67 @@
 # 参考文献与数据来源
 
-1. [IEEE Signal Processing Society. 2025 VIP Cup competition official document. ICIP, 2025, Task 1, pp. 1–7.](https://signalprocessingsociety.org/community-involvement/vip-cup-2025-icip-2025)
+以下 30 条按第一作者姓氏或机构名称排序，采用 Harvard 作者—年份格式。
 
-2. [F. Svanström, F. Alonso-Fernandez, C. Englund. A dataset for multi-sensor drone detection. Data in Brief 39, 2021, 107521. doi:10.1016/j.dib.2021.107521.](https://doi.org/10.1016/j.dib.2021.107521)
+Akyon, F.C., Onur Altinuc, S. and Temizel, A. (2022) ‘Slicing Aided Hyper Inference and Fine-Tuning for Small Object Detection’, *Proceedings of ICIP 2022*, pp. 966–970. <https://doi.org/10.1109/icip46576.2022.9897990>
 
-3. [D. Raghavan, V. Rao and Sethu Selvi S. AVID: A Weakly Aligned RGB-Infrared Dataset and Perturbation Benchmark for Tiny Aerial Targets. Preprint, 2026, arXiv:2610.40949.](https://arxiv.org/abs/2610.40949)
+Al Dawasari, H.J., Bilal, M., Moinuddin, M., Arshad, K. and Assaleh, K. (2023) ‘DeepVision: Enhanced Drone Detection and Recognition in Visible Imagery through Deep Learning Networks’, *Sensors*, 23(21), article 8711. <https://doi.org/10.3390/s23218711>
 
-4. [S. K. Shandilya et al. YOLO-based segmented dataset for drone vs. bird detection for deep and machine learning algorithms. Data in Brief 50, 2023, 109355. doi:10.1016/j.dib.2023.109355.](https://doi.org/10.1016/j.dib.2023.109355)
+Anasosalu Vasu, P.K., Gabriel, J., Zhu, J., Tuzel, O. and Ranjan, A. (2023) ‘FastViT: A Fast Hybrid Vision Transformer using Structural Reparameterization’, *Proceedings of ICCV 2023*, pp. 5762–5772. <https://doi.org/10.1109/iccv51070.2023.00532>
 
-5. [H. J. Al Dawasari et al. DeepVision: Enhanced Drone Detection and Recognition in Visible Imagery through Deep Learning Networks. Sensors 23(21), 2023, 8711. doi:10.3390/s23218711.](https://doi.org/10.3390/s23218711)
+Chen, J., Kao, S.h., He, H., Zhuo, W., Wen, S., Lee, C.H. and Chan, S.H.G. (2023) ‘Run, Don't Walk: Chasing Higher FLOPS for Faster Neural Networks’, *Proceedings of CVPR 2023*, pp. 12021–12031. <https://doi.org/10.1109/cvpr52729.2023.01157>
 
-6. [F. Svanström, F. Alonso-Fernandez, C. Englund. Drone Detection and Tracking in Real-Time by Fusion of Different Sensing Modalities. Drones 6(11), 2022, 317. doi:10.3390/drones6110317.](https://doi.org/10.3390/drones6110317)
+Chen, Y.T., Shi, J., Ye, Z., Mertz, C., Ramanan, D. and Kong, S. (2022) ‘Multimodal Object Detection via Probabilistic Ensembling’, *Proceedings of ECCV 2022*, pp. 139–158. <https://doi.org/10.1007/978-3-031-20077-9_9>
 
-7. [S. Kabir et al. SpectraSentinel: LightWeight Dual-Stream Real-Time Drone Detection, Tracking and Payload Identification. Preprint, 2025, arXiv:2507.22650.](https://arxiv.org/abs/2507.22650)
+Cortes, C. and Vapnik, V. (1995) ‘Support-vector networks’, *Machine Learning*, 20(3), pp. 273–297. <https://doi.org/10.1007/bf00994018>
 
-8. [L. Zhang et al. Weakly Aligned Cross-Modal Learning for Multispectral Pedestrian Detection. ICCV, 2019, 5126–5136. doi:10.1109/iccv.2019.00523.](https://doi.org/10.1109/iccv.2019.00523)
+Dalal, N. and Triggs, B. (2005) ‘Histograms of Oriented Gradients for Human Detection’, *Proceedings of CVPR 2005*, pp. 886–893. <https://doi.org/10.1109/cvpr.2005.177>
 
-9. [M. Yuan, X. Wei. C²Former: Calibrated and Complementary Transformer for RGB-Infrared Object Detection. IEEE TGRS 62, 2024, 1–12. doi:10.1109/tgrs.2024.3376819.](https://doi.org/10.1109/tgrs.2024.3376819)
+Ding, X., Zhang, X., Han, J. and Ding, G. (2022) ‘Scaling Up Your Kernels to 31×31: Revisiting Large Kernel Design in CNNs’, *Proceedings of CVPR 2022*, pp. 11953–11965. <https://doi.org/10.1109/cvpr52688.2022.01166>
 
-10. [Y. Chen et al. Multimodal Object Detection via Probabilistic Ensembling. ECCV, 2022, 139–158. doi:10.1007/978-3-031-20077-9_9.](https://doi.org/10.1007/978-3-031-20077-9_9)
+IEEE Signal Processing Society (2025) *2025 VIP Cup competition official document*. Task 1, pp. 1–7. Available at: <https://signalprocessingsociety.org/community-involvement/vip-cup-2025-icip-2025> (Accessed: 25 December 2026).
 
-11. [W. Zhao et al. MetaFusion: Infrared and Visible Image Fusion via Meta-Feature Embedding from Object Detection. CVPR, 2023, 13955–13965. doi:10.1109/cvpr52729.2023.01341.](https://doi.org/10.1109/cvpr52729.2023.01341)
+Kabir, S., Rifti, I.A., Tabib, H.M.S., Rahman, M., Sadi, S.I., Adil, H., Rumi, A.M.S. and Haider, C.M.R. (2025) ‘SpectraSentinel: Lightweight dual-stream real-time drone detection, tracking and payload identification’, *arXiv* [Preprint]. Available at: <https://arxiv.org/abs/2507.22650> (Accessed: 25 December 2026).
 
-12. [X. Peng et al. Balanced Multimodal Learning via On-the-fly Gradient Modulation. CVPR, 2022, 8228–8237. doi:10.1109/cvpr52688.2022.00806.](https://doi.org/10.1109/cvpr52688.2022.00806)
+Liu, X., Peng, H., Zheng, N., Yang, Y., Hu, H. and Yuan, Y. (2023) ‘EfficientViT: Memory Efficient Vision Transformer with Cascaded Group Attention’, *Proceedings of CVPR 2023*, pp. 14420–14430. <https://doi.org/10.1109/cvpr52729.2023.01386>
 
-13. [Y. Wei et al. Enhancing Multimodal Cooperation via Sample-Level Modality Valuation. CVPR, 2024, 27328–27337. doi:10.1109/cvpr52733.2024.02581.](https://doi.org/10.1109/cvpr52733.2024.02581)
+Liu, Z., Mao, H., Wu, C.Y., Feichtenhofer, C., Darrell, T. and Xie, S. (2022) ‘A ConvNet for the 2020s’, *Proceedings of CVPR 2022*, pp. 11966–11976. <https://doi.org/10.1109/cvpr52688.2022.01167>
 
-14. [M. Ma et al. Are Multimodal Transformers Robust to Missing Modality? CVPR, 2022, 18156–18165. doi:10.1109/cvpr52688.2022.01764.](https://doi.org/10.1109/cvpr52688.2022.01764)
+Ma, M., Ren, J., Zhao, L., Testuggine, D. and Peng, X. (2022) ‘Are Multimodal Transformers Robust to Missing Modality?’, *Proceedings of CVPR 2022*, pp. 18156–18165. <https://doi.org/10.1109/cvpr52688.2022.01764>
 
-15. [Q. Xie et al. Beyond Fusion: Modality Hallucination-based Multispectral Fusion for Pedestrian Detection. WACV, 2024, 644–653. doi:10.1109/wacv57701.2024.00071.](https://doi.org/10.1109/wacv57701.2024.00071)
+Maaz, M., Shaker, A., Cholakkal, H., Khan, S., Zamir, S.W., Anwer, R.M. and Shahbaz Khan, F. (2023) ‘EdgeNeXt: Efficiently Amalgamated CNN-Transformer Architecture for Mobile Vision Applications’, *Proceedings of ECCV Workshops 2022*, pp. 3–20. <https://doi.org/10.1007/978-3-031-25082-8_1>
 
-16. [M. Sandler et al. MobileNetV2: Inverted Residuals and Linear Bottlenecks. CVPR, 2018, 4510–4520. doi:10.1109/cvpr.2018.00474.](https://doi.org/10.1109/cvpr.2018.00474)
+Peng, X., Wei, Y., Deng, A., Wang, D. and Hu, D. (2022) ‘Balanced Multimodal Learning via On-the-fly Gradient Modulation’, *Proceedings of CVPR 2022*, pp. 8228–8237. <https://doi.org/10.1109/cvpr52688.2022.00806>
 
-17. [Q. Wang et al. ECA-Net: Efficient Channel Attention for Deep Convolutional Neural Networks. CVPR, 2020, 11531–11539. doi:10.1109/cvpr42600.2020.01155.](https://doi.org/10.1109/cvpr42600.2020.01155)
+Qin, D., Leichner, C., Delakis, M., Fornoni, M., Luo, S., Yang, F., Wang, W., Banbury, C., Ye, C., Akin, B., Aggarwal, V., Zhu, T., Moro, D. and Howard, A. (2024) ‘MobileNetV4: Universal Models for the Mobile Ecosystem’, *Proceedings of ECCV 2024*, pp. 78–96. <https://doi.org/10.1007/978-3-031-73661-2_5>
 
-18. [P. K. A. Vasu et al. MobileOne: An Improved One millisecond Mobile Backbone. CVPR, 2023, 7907–7917. doi:10.1109/cvpr52729.2023.00764.](https://doi.org/10.1109/cvpr52729.2023.00764)
+Raghavan, D., Rao, V. and S., S.S. (2026) ‘AVID: A weakly aligned RGB-infrared dataset and perturbation benchmark for tiny aerial targets’, *arXiv* [Preprint]. Available at: <https://arxiv.org/abs/2610.40949> (Accessed: 25 December 2026).
 
-19. [P. K. Anasosalu Vasu et al. FastViT: A Fast Hybrid Vision Transformer using Structural Reparameterization. ICCV, 2023, 5762–5772. doi:10.1109/iccv51070.2023.00532.](https://doi.org/10.1109/iccv51070.2023.00532)
+Sandler, M., Howard, A., Zhu, M., Zhmoginov, A. and Chen, L.C. (2018) ‘MobileNetV2: Inverted Residuals and Linear Bottlenecks’, *Proceedings of CVPR 2018*, pp. 4510–4520. <https://doi.org/10.1109/cvpr.2018.00474>
 
-20. [A. Wang et al. RepViT: Revisiting Mobile CNN From ViT Perspective. CVPR, 2024, 15909–15920. doi:10.1109/cvpr52733.2024.01506.](https://doi.org/10.1109/cvpr52733.2024.01506)
+Shandilya, S.K., Srivastav, A., Yemets, K., Datta, A. and Nagar, A.K. (2023) ‘YOLO-based segmented dataset for drone vs. bird detection for deep and machine learning algorithms’, *Data in Brief*, 50, article 109355. <https://doi.org/10.1016/j.dib.2023.109355>
 
-21. [Corinna Cortes, Vladimir Vapnik. Support-vector networks. Machine Learning 20, 1995, 273-297.](https://doi.org/10.1007/bf00994018)
+Svanström, F., Alonso-Fernandez, F. and Englund, C. (2021) ‘A dataset for multi-sensor drone detection’, *Data in Brief*, 39, article 107521. <https://doi.org/10.1016/j.dib.2021.107521>
 
-22. [N. Dalal, B. Triggs. Histograms of Oriented Gradients for Human Detection. CVPR, 2005, 886-893.](https://doi.org/10.1109/cvpr.2005.177)
+Svanström, F., Alonso-Fernandez, F. and Englund, C. (2022) ‘Drone Detection and Tracking in Real-Time by Fusion of Different Sensing Modalities’, *Drones*, 6(11), article 317. <https://doi.org/10.3390/drones6110317>
 
-23. [Fatih Cagatay Akyon, Sinan Onur Altinuc, Alptekin Temizel. Slicing Aided Hyper Inference and Fine-Tuning for Small Object Detection. ICIP, 2022, 966-970.](https://doi.org/10.1109/icip46576.2022.9897990)
+Vasu, P.K.A., Gabriel, J., Zhu, J., Tuzel, O. and Ranjan, A. (2023) ‘MobileOne: An Improved One millisecond Mobile Backbone’, *Proceedings of CVPR 2023*, pp. 7907–7917. <https://doi.org/10.1109/cvpr52729.2023.00764>
 
-24. [Kan Wu, Jinnian Zhang, Houwen Peng et al.. TinyViT: Fast Pretraining Distillation for Small Vision Transformers. ECCV, 2022, 68-85.](https://doi.org/10.1007/978-3-031-19803-8_5)
+Wang, A., Chen, H., Lin, Z., Han, J. and Ding, G. (2024) ‘RepViT: Revisiting Mobile CNN From ViT Perspective’, *Proceedings of CVPR 2024*, pp. 15909–15920. <https://doi.org/10.1109/cvpr52733.2024.01506>
 
-25. [Zhuang Liu, Hanzi Mao, Chao-Yuan Wu et al.. A ConvNet for the 2020s. CVPR, 2022, 11966-11976.](https://doi.org/10.1109/cvpr52688.2022.01167)
+Wang, Q., Wu, B., Zhu, P., Li, P., Zuo, W. and Hu, Q. (2020) ‘ECA-Net: Efficient Channel Attention for Deep Convolutional Neural Networks’, *Proceedings of CVPR 2020*, pp. 11531–11539. <https://doi.org/10.1109/cvpr42600.2020.01155>
 
-26. [Xiaohan Ding, Xiangyu Zhang, Jungong Han et al.. Scaling Up Your Kernels to 31×31: Revisiting Large Kernel Design in CNNs. CVPR, 2022, 11953-11965.](https://doi.org/10.1109/cvpr52688.2022.01166)
+Wei, Y., Feng, R., Wang, Z. and Hu, D. (2024) ‘Enhancing Multimodal Cooperation via Sample-Level Modality Valuation’, *Proceedings of CVPR 2024*, pp. 27328–27337. <https://doi.org/10.1109/cvpr52733.2024.02581>
 
-27. [Jierun Chen, Shiu-hong Kao, Hao He et al.. Run, Don't Walk: Chasing Higher FLOPS for Faster Neural Networks. CVPR, 2023, 12021-12031.](https://doi.org/10.1109/cvpr52729.2023.01157)
+Wu, K., Zhang, J., Peng, H., Liu, M., Xiao, B., Fu, J. and Yuan, L. (2022) ‘TinyViT: Fast Pretraining Distillation for Small Vision Transformers’, *Proceedings of ECCV 2022*, pp. 68–85. <https://doi.org/10.1007/978-3-031-19803-8_5>
 
-28. [Xinyu Liu, Houwen Peng, Ningxin Zheng et al.. EfficientViT: Memory Efficient Vision Transformer with Cascaded Group Attention. CVPR, 2023, 14420-14430.](https://doi.org/10.1109/cvpr52729.2023.01386)
+Xie, Q., Cheng, T.Y., Zhong, J.X., Zhou, K., Markham, A. and Trigoni, N. (2024) ‘Beyond Fusion: Modality Hallucination-based Multispectral Fusion for Pedestrian Detection’, *Proceedings of WACV 2024*, pp. 644–653. <https://doi.org/10.1109/wacv57701.2024.00071>
 
-29. [Danfeng Qin, Chas Leichner, Manolis Delakis et al.. MobileNetV4: Universal Models for the Mobile Ecosystem. ECCV, 2024, 78-96.](https://doi.org/10.1007/978-3-031-73661-2_5)
+Yuan, M. and Wei, X. (2024) ‘C²Former: Calibrated and Complementary Transformer for RGB-Infrared Object Detection’, *IEEE Transactions on Geoscience and Remote Sensing*, 62, pp. 1–12. <https://doi.org/10.1109/tgrs.2024.3376819>
 
-30. [Muhammad Maaz, Abdelrahman Shaker, Hisham Cholakkal et al.. EdgeNeXt: Efficiently Amalgamated CNN-Transformer Architecture for Mobile Vision Applications. ECCV Workshops, 2023, 3-20.](https://doi.org/10.1007/978-3-031-25082-8_1)
+Zhang, L., Zhu, X., Chen, X., Yang, X., Lei, Z. and Liu, Z. (2019) ‘Weakly Aligned Cross-Modal Learning for Multispectral Pedestrian Detection’, *Proceedings of ICCV 2019*, pp. 5126–5136. <https://doi.org/10.1109/iccv.2019.00523>
+
+Zhao, W., Xie, S., Zhao, F., He, Y. and Lu, H. (2023) ‘MetaFusion: Infrared and Visible Image Fusion via Meta-Feature Embedding from Object Detection’, *Proceedings of CVPR 2023*, pp. 13955–13965. <https://doi.org/10.1109/cvpr52729.2023.01341>
+
+## 数据版本
 
 [AVID release](https://huggingface.co/datasets/Dharini24/AVID/tree/1c265ab53fc190eacafd82af5bec18bb7a05e181)
