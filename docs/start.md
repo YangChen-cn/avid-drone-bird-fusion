@@ -77,7 +77,11 @@ python -m src.data
 
 核验文件完整性会读取 val，训练和模型选择不会使用 val。某帧有三只鸟时，对应三行样本。不能把图像对数和样本数互换。
 
-## 5　完成一次小实验
+## 5　先跑支持向量机基线
+
+在根目录执行 `python -m src.four --svm-only`。它会使用全部内部训练目标，在 CPU 上提取双路 HOG 并拟合线性 SVM。看到 all 行的 parameters=649 后，去 runs/svm_baseline/comparison.csv 查看结果。想直接做四方法比较，也可以跳到第 6 节，最后统一拟合 SVM。
+
+### 用少量样本练习神经网络训练
 
 ```bash
 python -m src.train --run first --mode fusion --epochs 1 --limit 128
@@ -96,9 +100,10 @@ python -m src.train --run pilot42 --seed 42 --epochs 3
 python -m src.report --run pilot42
 python -m src.train --run pilot73 --seed 73 --epochs 3
 python -m src.report --run pilot73
+python -m src.four
 ```
 
-本地已经有同名目录时可直接运行 report 和 predict。重新训练请换新名字，例如 repeat17。每次默认按 fusion、rgb、ir 顺序各训练三轮。切换训练种子只改变初始化、洗牌和翻转，视频划分种子固定为 42。不同硬件上末位数字可能不一致。
+最后一条命令生成 [四方法对比表](four.md)，前三组 report 命令另生成诊断结果。已有完整同名训练目录时跳过训练，直接运行 report 和 four。重新训练请换新名字，例如 repeat17。每次默认按 fusion、rgb、ir 顺序各训练三轮。切换训练种子只改变初始化、洗牌和翻转，视频划分种子固定为 42。不同硬件上末位数字可能不一致。
 
 | 参数 | 含义 | 默认值 |
 |---|---|---|

@@ -1,4 +1,4 @@
-# Opening report sources
+# 参考文献与数据来源
 
 1. [IEEE Signal Processing Society. 2025 VIP Cup competition official document. ICIP, 2025, Task 1, pp. 1–7.](https://signalprocessingsociety.org/community-involvement/vip-cup-2025-icip-2025)
 
@@ -39,5 +39,25 @@
 19. [P. K. Anasosalu Vasu et al. FastViT: A Fast Hybrid Vision Transformer using Structural Reparameterization. ICCV, 2023, 5762–5772. doi:10.1109/iccv51070.2023.00532.](https://doi.org/10.1109/iccv51070.2023.00532)
 
 20. [A. Wang et al. RepViT: Revisiting Mobile CNN From ViT Perspective. CVPR, 2024, 15909–15920. doi:10.1109/cvpr52733.2024.01506.](https://doi.org/10.1109/cvpr52733.2024.01506)
+
+21. [Corinna Cortes, Vladimir Vapnik. Support-vector networks. Machine Learning 20, 1995, 273-297.](https://doi.org/10.1007/bf00994018)
+
+22. [N. Dalal, B. Triggs. Histograms of Oriented Gradients for Human Detection. CVPR, 2005, 886-893.](https://doi.org/10.1109/cvpr.2005.177)
+
+23. [Fatih Cagatay Akyon, Sinan Onur Altinuc, Alptekin Temizel. Slicing Aided Hyper Inference and Fine-Tuning for Small Object Detection. ICIP, 2022, 966-970.](https://doi.org/10.1109/icip46576.2022.9897990)
+
+24. [Kan Wu, Jinnian Zhang, Houwen Peng et al.. TinyViT: Fast Pretraining Distillation for Small Vision Transformers. ECCV, 2022, 68-85.](https://doi.org/10.1007/978-3-031-19803-8_5)
+
+25. [Zhuang Liu, Hanzi Mao, Chao-Yuan Wu et al.. A ConvNet for the 2020s. CVPR, 2022, 11966-11976.](https://doi.org/10.1109/cvpr52688.2022.01167)
+
+26. [Xiaohan Ding, Xiangyu Zhang, Jungong Han et al.. Scaling Up Your Kernels to 31×31: Revisiting Large Kernel Design in CNNs. CVPR, 2022, 11953-11965.](https://doi.org/10.1109/cvpr52688.2022.01166)
+
+27. [Jierun Chen, Shiu-hong Kao, Hao He et al.. Run, Don't Walk: Chasing Higher FLOPS for Faster Neural Networks. CVPR, 2023, 12021-12031.](https://doi.org/10.1109/cvpr52729.2023.01157)
+
+28. [Xinyu Liu, Houwen Peng, Ningxin Zheng et al.. EfficientViT: Memory Efficient Vision Transformer with Cascaded Group Attention. CVPR, 2023, 14420-14430.](https://doi.org/10.1109/cvpr52729.2023.01386)
+
+29. [Danfeng Qin, Chas Leichner, Manolis Delakis et al.. MobileNetV4: Universal Models for the Mobile Ecosystem. ECCV, 2024, 78-96.](https://doi.org/10.1007/978-3-031-73661-2_5)
+
+30. [Muhammad Maaz, Abdelrahman Shaker, Hisham Cholakkal et al.. EdgeNeXt: Efficiently Amalgamated CNN-Transformer Architecture for Mobile Vision Applications. ECCV Workshops, 2023, 3-20.](https://doi.org/10.1007/978-3-031-25082-8_1)
 
 [AVID release](https://huggingface.co/datasets/Dharini24/AVID/tree/1c265ab53fc190eacafd82af5bec18bb7a05e181)
